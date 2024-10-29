@@ -1,10 +1,6 @@
 # Integrantes
 * Juan Sebastián Pardo Parra - Ingeniería Informática - 242707 
 * Sergio Andres González Roa - Ingeniería Informática - 242573 
-# Introducción
-Aquí tienes una propuesta para la introducción y objetivo de esta práctica siguiendo el estilo que compartiste:
-
----
 
 # Introducción
 
