@@ -13,4 +13,7 @@ A lo largo de esta wiki se documentará el proceso de desarrollo, la implementac
 # Diagrama de actividades
 Para comprender el flujo de funcionamiento del sistema, a continuación se presenta el diagrama de actividades que describe cada etapa en el proceso de monitoreo y control de temperatura, desde la captura de datos hasta la visualización en el panel de IoT.
 
-![Diagrama de tareas workshop5](https://github.com/user-attachments/assets/9544bf49-f7c2-49a2-8029-1e90afc59307)
+
+<p align="center">
+<img width="409" alt="Diagrama de tareas workshop5" src="https://github.com/user-attachments/assets/9544bf49-f7c2-49a2-8029-1e90afc59307">
+</p>
