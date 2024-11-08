@@ -10,10 +10,16 @@ El sistema desarrollado busca integrar sensores de temperatura y actuadores con 
 
 A lo largo de esta wiki se documentará el proceso de desarrollo, la implementación, las pruebas realizadas, y se incluirá un video demostrativo que muestra el funcionamiento del prototipo.
 
-# Diagrama de actividades
+## Diagrama de actividades
 Para comprender el flujo de funcionamiento del sistema, a continuación se presenta el diagrama de actividades que describe cada etapa en el proceso de monitoreo y control de temperatura, desde la captura de datos hasta la visualización en el panel de IoT.
-
 
 <p align="center">
 <img width="409" alt="Diagrama de tareas workshop5" src="https://github.com/user-attachments/assets/9544bf49-f7c2-49a2-8029-1e90afc59307">
+</p>
+
+## Diagrama de arquitectura
+
+Adicionalmente, buscando representar todo el proceso que se realiza, se hizo el siguiente diagrama de arquitectura que ilustra la estructura del sistema de monitoreo y control de temperatura desarrollado en este proyecto. Este sistema está compuesto por un ESP32, configurado como el controlador principal (maestro), y un Arduino Uno, que funciona como dispositivo periférico (esclavo) conectado mediante comunicación I2C. El ESP32 solicita periódicamente datos de temperatura al Arduino Uno, el cual captura la información a través de un sensor de temperatura. Una vez obtenida la lectura, el ESP32 procesa los datos y los envía a la plataforma ThingSpeak a través de una conexión Wi-Fi, permitiendo el monitoreo remoto en tiempo real. Este diseño permite la visualización de la temperatura remotamente, así como la generación de alertas cuando se supera el umbral definido, asegurando así un control eficiente del sistema de monitoreo en un entorno IoT.
+<p align="center">
+<img width="409" alt="Diagrama de arquitectura workshop5" src="https://github.com/user-attachments/assets/9d0ab47e-1f1c-46d7-b86b-674d4d0d37cf">
 </p>
