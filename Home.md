@@ -17,6 +17,8 @@ Para comprender el flujo de funcionamiento del sistema, a continuación se prese
 <img width="409" alt="Diagrama de tareas workshop5" src="https://github.com/user-attachments/assets/9544bf49-f7c2-49a2-8029-1e90afc59307">
 </p>
 
+Para dar un detalle adicional, elaboramos el siguiente diagrama desglosado. Aunque sigue el mismo proceso del diagrama anterior, en esta versión se pueden observar con mayor claridad las actividades específicas de cada componente y las decisiones tomadas en cada etapa del sistema. De esta forma permitir una comprensión más profunda del funcionamiento del sistema de monitoreo y control de temperatura, mostrando de manera precisa cómo interactúan el hardware y la plataforma IoT.
+
 <p align="center">
 <img width="409" alt="Diagrama de tareas workshop5" src="https://github.com/user-attachments/assets/3e77b1b1-1891-4af3-9d01-1db448bd8ac7">
 </p>
